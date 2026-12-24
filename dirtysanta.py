@@ -64,18 +64,6 @@ def main():
         print(f"{name}: {number}")
 
     play_game(participants)
-    names = get_names()
-
-    if len(names) < 2:
-        print("You need at least 2 participants to play Dirty Santa.")
-        return
-
-    participants = assign_numbers(names)
-    print("\nParticipants and their numbers:")
-    for name, number in participants.items():
-        print(f"{name}: {number}")
-
-    play_game(participants)
 
 if __name__ == "__main__":
     main()

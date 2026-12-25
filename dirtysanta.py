@@ -21,7 +21,9 @@ def get_names():
         name = input("Name: ").strip()
         if name.lower() == 'done':
             break
-        if name:
+        if name in names:
+            print(f"{name} is already in. Add a last initial to tell them apart.")
+        elif name:
             names.append(name)
     return names
 

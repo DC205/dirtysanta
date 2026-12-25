@@ -44,7 +44,7 @@ Whether you're part of DC205 or just looking for creative ideas, this repo is fo
    python dirtysanta.py
    ```
 
-3. Follow the prompts to enter participant names (type `done` when finished).
+3. Follow the prompts to enter participant names (type `done` when finished). Each name must be different, so add a last initial if two people share one.
 
 To customize the art, edit the `ascii_art` variable in `dirtysanta.py`.
 

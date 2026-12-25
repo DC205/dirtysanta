@@ -45,7 +45,7 @@ def play_game(participants):
     # Final steal for participant with number 1
     first_player = sorted_participants[0][0]
     print(f"Special Rule: {first_player} (who started first) gets one last chance to steal if they choose!")
-    final_choice = input("{first_player}, would you like to steal? (yes/no): ").strip().lower()
+    final_choice = input(f"{first_player}, would you like to steal? (yes/no): ").strip().lower()
     if final_choice == 'yes':
         print(f"{first_player} gets to steal as the final move!")
     else:

@@ -32,26 +32,21 @@ Whether you're part of DC205 or just looking for creative ideas, this repo is fo
 ### Prerequisites
 - Python 3.6+
 
-### Running the ASCII Art Script
+### Running the Game
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<username>/dc205-dirty-santa.git
-   cd dc205-dirty-santa
+   git clone https://github.com/DC205/dirtysanta.git
+   cd dirtysanta
    ```
 
-2. Run the script:
+2. Run the script, which shows the ASCII art and then starts the game:
    ```bash
-   python display_ascii_art.py
+   python dirtysanta.py
    ```
 
-3. Customize the script by editing the `ascii_art` variable in `display_ascii_art.py`.
+3. Follow the prompts to enter participant names (type `done` when finished).
 
-### Running the Gift Randomizer
-1. Execute the randomizer script:
-   ```bash
-   python gift_randomizer.py
-   ```
-2. Follow the prompts to input participant names and gifts.
+To customize the art, edit the `ascii_art` variable in `dirtysanta.py`.
 
 ---
 

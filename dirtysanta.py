@@ -21,7 +21,9 @@ def get_names():
         name = input("Name: ").strip()
         if name.lower() == 'done':
             break
-        if name:
+        if name in names:
+            print(f"{name} is already in. Add a last initial to tell them apart.")
+        elif name:
             names.append(name)
     return names
 
@@ -45,7 +47,7 @@ def play_game(participants):
     # Final steal for participant with number 1
     first_player = sorted_participants[0][0]
     print(f"Special Rule: {first_player} (who started first) gets one last chance to steal if they choose!")
-    final_choice = input("{first_player}, would you like to steal? (yes/no): ").strip().lower()
+    final_choice = input(f"{first_player}, would you like to steal? (yes/no): ").strip().lower()
     if final_choice == 'yes':
         print(f"{first_player} gets to steal as the final move!")
     else:
@@ -60,18 +62,6 @@ def main():
 
     participants = assign_numbers(names)
     print("Participants and their numbers:")
-    for name, number in participants.items():
-        print(f"{name}: {number}")
-
-    play_game(participants)
-    names = get_names()
-
-    if len(names) < 2:
-        print("You need at least 2 participants to play Dirty Santa.")
-        return
-
-    participants = assign_numbers(names)
-    print("\nParticipants and their numbers:")
     for name, number in participants.items():
         print(f"{name}: {number}")
 
